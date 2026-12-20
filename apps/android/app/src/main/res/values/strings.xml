@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thacti</string>
+    <string name="accessibility_service_label">Thacti Floating Bubble</string>
+    <string name="accessibility_service_description">แสดงปุ่มลอย Thacti ข้างช่องพิมพ์สำหรับสั่งงานด้วยเสียงไทย-อังกฤษ แปลภาษา และปรับระดับภาษา โดยซ่อนตัวอัตโนมัติในช่องรหัสผ่านและแอปธนาคารไทยทั้ง 18 แอป</string>
+    <string name="quick_tile_label">Thacti Bubble</string>
+    <string name="voice_channel_name">Thacti Voice Capture</string>
+    <string name="voice_notification_title">Thacti กำลังรับเสียง</string>
+    <string name="voice_notification_text">แตะปุ่มลอยอีกครั้งเพื่อหยุดและวางข้อความ</string>
+</resources>

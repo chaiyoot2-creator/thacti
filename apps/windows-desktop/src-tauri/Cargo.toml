@@ -1,0 +1,66 @@
+[workspace]
+members = [
+    ".",
+    "crates/config-secrets",
+    "crates/audio-capture",
+    "crates/byok-ai-router",
+    "crates/win-input-bridge",
+    "crates/sync-bridge",
+    "crates/screen-ocr",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tracing = "0.1"
+secrecy = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "process", "fs"] }
+tokio-util = "0.7"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "multipart", "stream"] }
+uuid = { version = "1", features = ["v7"] }
+
+[package]
+name = "thacti-desktop"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "thacti_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+config-secrets = { path = "crates/config-secrets" }
+audio-capture = { path = "crates/audio-capture" }
+byok-ai-router = { path = "crates/byok-ai-router" }
+win-input-bridge = { path = "crates/win-input-bridge" }
+sync-bridge = { path = "crates/sync-bridge" }
+screen-ocr = { path = "crates/screen-ocr" }
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-single-instance = "2"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+secrecy.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+reqwest.workspace = true
+uuid.workspace = true
+directories = "6"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

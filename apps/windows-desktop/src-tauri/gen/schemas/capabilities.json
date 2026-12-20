@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capability for Thacti windows","local":true,"windows":["settings","hud","pill","quick-ai"],"permissions":["core:default"]}}

@@ -1,0 +1,18 @@
+[package]
+name = "byok-ai-router"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+config-secrets = { path = "../config-secrets" }
+async-trait = "0.1"
+reqwest.workspace = true
+secrecy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+
+[dev-dependencies]
+wiremock = "0.6"

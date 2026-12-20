@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability for Thacti windows",
+  "windows": ["settings", "hud", "pill", "quick-ai"],
+  "permissions": [
+    "core:default"
+  ]
+}

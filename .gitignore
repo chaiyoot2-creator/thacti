@@ -1,0 +1,25 @@
+# Dependencies & build outputs
+node_modules/
+apps/windows-desktop/dist/
+apps/windows-desktop/src-tauri/target/
+apps/android/.gradle/
+apps/android/build/
+apps/android/app/build/
+apps/android/local.properties
+builds/
+
+# Local databases, keys & secrets
+*.db
+*.db-wal
+*.db-shm
+*.keystore
+*.jks
+.env
+.env.*
+
+# Reference vendor binaries (do not commit)
+Acti-Setup-*.exe
+*.xapk
+*.apk
+*.exe
+*.idsig
